@@ -1,0 +1,10 @@
+
+services:
+  - type: web
+    name: empresa-streamlit
+    env: python
+    plan: free
+    buildCommand: ''
+    startCommand: ./start.sh
+    autoDeploy: true
+    branch: main
